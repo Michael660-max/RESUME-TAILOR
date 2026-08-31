@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "company": "Capital One Canada",
+    "role": "Intern, Full Stack Software Engineer - Team Sprout - Winter 2027",
+    "classification": "TARGETABLE",
+    "generated": "2026-08-30",
+    "base_alignment": 68,
+    "tailored_alignment": 89
+  },
+  "experience": [
+    {
+      "title": "Software Developer Intern",
+      "dates": "May 2026 -- Dec 2026",
+      "org": "Royal Bank of Canada (RBC)",
+      "location": "Toronto, ON",
+      "bullets": [
+        {
+          "text": "Shipped production features for new-construction mortgage pre-approval, moving data from an Angular intake app through Java Spring Boot services and Camunda workflow orchestration into downstream advisor CRM systems.",
+          "facts": [
+            "rbc_001",
+            "rbc_002",
+            "rbc_003",
+            "rbc_004",
+            "rbc_005",
+            "rbc_006"
+          ]
+        },
+        {
+          "text": "Automated pull-request review in a CI/CD workflow, cutting LLM context retrieval by up to \\textbf{70\\%} with cached dependency maps across Java, Angular, Python, and React repositories.",
+          "facts": [
+            "rbc_017",
+            "rbc_018",
+            "rbc_019",
+            "rbc_020",
+            "rbc_021",
+            "rbc_022",
+            "rbc_023",
+            "rbc_024"
+          ]
+        },
+        {
+          "text": "Upgraded multiple Java services to \\textbf{Java 25} and \\textbf{Spring Boot 4}, validating each migration with unit tests, Postman, and regression testing in dev and UAT environments.",
+          "facts": [
+            "rbc_009",
+            "rbc_010",
+            "rbc_011",
+            "rbc_012",
+            "rbc_013",
+            "rbc_014",
+            "rbc_015",
+            "rbc_016"
+          ]
+        },
+        {
+          "text": "Built an AI interview listener on RBC's internal AI gateway that cut manual review effort by \\textbf{50\\%}, ranked \\textbf{1st} in its use-case category, and presented it to \\textbf{4} vice presidents.",
+          "facts": [
+            "rbc_025",
+            "rbc_026",
+            "rbc_027",
+            "rbc_028",
+            "rbc_029",
+            "rbc_030",
+            "rbc_031"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Software Developer Intern",
+      "dates": "Jan 2026 -- April 2026",
+      "org": "Appficiency",
+      "location": "Toronto, ON",
+      "bullets": [
+        {
+          "text": "Reduced Oracle NetSuite test generation time by \\textbf{50\\%} by building a TypeScript/Express platform that generated test cases from Bitbucket repository context, extended across \\textbf{4 company products}.",
+          "facts": [
+            "app_001",
+            "app_002",
+            "app_003",
+            "app_004",
+            "app_005",
+            "app_006",
+            "app_007"
+          ]
+        },
+        {
+          "text": "Drove consultant adoption by evaluating existing testing tools, delivering \\textbf{2} results presentations and \\textbf{6 feature walkthroughs}, and writing Confluence, README, and testing documentation.",
+          "facts": [
+            "app_012",
+            "app_013",
+            "app_014",
+            "app_015",
+            "app_016"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Software Developer Intern",
+      "dates": "June 2025 -- Dec 2025",
+      "org": "RWS Hoists \\& Cranes",
+      "location": "Scarborough, ON",
+      "bullets": [
+        {
+          "text": "Reduced engineer and PM lookup time by \\textbf{45\\%} by building an authenticated React/Express internal platform over \\textbf{33k+} PostgreSQL finance and project records.",
+          "facts": [
+            "rws_001",
+            "rws_002",
+            "rws_003",
+            "rws_004",
+            "rws_005",
+            "rws_006"
+          ]
+        },
+        {
+          "text": "Automated sales, expense, accounting, and email workflows by integrating QuickBooks with PostgreSQL, and modernized \\textbf{4 legacy internal services} across MERN and LAMP stacks on AWS and GCP.",
+          "facts": [
+            "rws_006",
+            "rws_007",
+            "rws_008",
+            "rws_009",
+            "rws_010",
+            "rws_011",
+            "rws_012",
+            "rws_013",
+            "rws_014",
+            "rws_015",
+            "rws_016",
+            "rws_017",
+            "rws_018",
+            "rws_019"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research Assistant",
+      "dates": "Jan 2025 -- April 2025",
+      "org": "University of Toronto",
+      "location": "Mississauga, ON",
+      "bullets": [
+        {
+          "text": "Led a \\textbf{6-person team} to deploy a public-facing React, Node.js, and PostgreSQL platform covering roughly \\textbf{50\\%} of Ontario libraries, with Mapbox GL search, distance filtering, and event browsing.",
+          "facts": [
+            "research_001",
+            "research_002",
+            "research_003",
+            "research_004",
+            "research_005",
+            "research_006",
+            "research_007",
+            "research_009",
+            "research_010",
+            "research_011",
+            "research_012"
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "SCALE",
+      "url": "https://github.com/Michael660-max/SCALE",
+      "tech": "Java, MongoDB, Docker Compose, Python, Bash",
+      "dates": "",
+      "bullets": [
+        {
+          "text": "Built a service-oriented Java backend of separate User, Product, and Order services integrating over configurable HTTP APIs, persisting to MongoDB provisioned via Docker Compose.",
+          "facts": [
+            "scale_001",
+            "scale_002",
+            "scale_003",
+            "scale_004",
+            "scale_005",
+            "scale_006",
+            "scale_007",
+            "scale_008"
+          ]
+        },
+        {
+          "text": "Load-tested the services at over \\textbf{300 requests/second} across \\textbf{4 virtual machines} using a multithreaded Python load generator and load balancer, with a processor-sized thread pool and caching.",
+          "facts": [
+            "scale_010",
+            "scale_011",
+            "scale_015",
+            "scale_016",
+            "scale_017",
+            "scale_018",
+            "scale_019",
+            "scale_020"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agentic Project Mentor",
+      "url": "https://github.com/CSC392-CSC492-Building-AI-ML-systems/AgenticMentor-Winter2026",
+      "tech": "TypeScript, Next.js, React, Python, FastAPI, Supabase",
+      "dates": "Jan 2026 -- April 2026",
+      "bullets": [
+        {
+          "text": "Built a full-stack planning tool with a TypeScript/Next.js frontend and Python/FastAPI backend that turns rough software ideas into requirements, architecture diagrams, and task breakdowns.",
+          "facts": [
+            "mentor_001",
+            "mentor_002",
+            "mentor_003",
+            "mentor_004",
+            "mentor_007",
+            "mentor_009"
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Languages",
+      "items": "JavaScript, TypeScript, Java, Python, SQL, C, C++, Bash"
+    },
+    {
+      "label": "Backend/Data",
+      "items": "Node.js, Express, Spring Boot, FastAPI, Camunda, HTTP APIs, PostgreSQL, MySQL, MongoDB"
+    },
+    {
+      "label": "Frontend",
+      "items": "React, Angular, Next.js, jQuery, Mapbox GL"
+    },
+    {
+      "label": "Cloud/Testing",
+      "items": "AWS, GCP, Docker, Linux, Git, GitHub Actions, unit testing, regression testing, Postman, Jest"
+    }
+  ]
+}

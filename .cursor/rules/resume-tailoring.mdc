@@ -1,0 +1,65 @@
+---
+description: Resume tailoring workflow — classify the JD before changing anything
+alwaysApply: true
+---
+
+# Step 0: Classify the JD before tailoring
+
+The objective is NOT a different resume for every job. It is the **strongest** resume for every job. Sometimes that means **zero changes**.
+
+Classify every JD first, and state the classification in `analysis.md`:
+
+## 1. GENERAL
+Broad SWE hiring, little team-specific specialization. Signals: "hiring across all our teams", generic language list ("Python, Java, or C++"), fundamentals-only asks (algorithms, data structures, OOP), no named internal stack.
+
+**Default to the base resume.** Change something only if it is *clearly stronger on its own merits*, independent of this JD. Do not narrow Skills, do not drop credentials or prestige signals, do not swap strong bullets for keyword-adjacent ones. A change that only pays off if the reader is on one specific team is not justified here.
+
+## 2. TARGETABLE
+Meaningful technical/domain preferences that overlap verified facts in `master_facts.yaml`.
+
+Tailor selectively — reorder, reselect, resurface underrepresented supported facts.
+
+## 3. SPECIALIZED_MISMATCH
+Requires specialized experience not meaningfully supported by the fact bank.
+
+Do not distort the resume chasing it. Submit the strongest base resume, and say plainly that the role is a weak fit.
+
+# The GENERAL trap
+
+Under GENERAL, every removal costs real signal and buys nothing team-specific. Before any change, ask:
+
+> Would this change still be an improvement if I knew nothing about this company?
+
+If no, revert it. Concretely, under GENERAL do **not**:
+
+- drop a skills category (e.g. Frontend) to make room for a themed one
+- drop a credential (e.g. "Linux Foundation-proposed") for space
+- compress wording so far that content is lost, purely to fit an added section
+- replace a quantified accomplishment with a less-quantified but more on-theme one
+
+Adding a genuinely missing dimension (e.g. a systems project when the base shows none) can still qualify — but only if what it displaces is weaker *in general*, not just less on-theme.
+
+# Every run must still
+
+- cite fact IDs per bullet and pass `python3 render.py <content.json> --check-only`
+- render through `resume_template.tex` (never overwrite it) via `render.py`
+- compile and verify exactly one page via `./build.sh <dir>`
+- fix overflow in content only — never fonts, margins, or spacing
+
+# Artifacts: the deliverable is the PDF
+
+The user wants the final PDF for the application, not a paper trail. By default, write only:
+
+| File | Source |
+|---|---|
+| `job_description.txt` | pasted JD, kept for record-keeping only |
+| `resume_content.json` | the content, with fact IDs on every bullet (needed for validation, not for the user to read) |
+| `resume.tex`, `resume.pdf` | rendered + compiled |
+
+Do **not** write `analysis.md`, `strategy.md`, `validation.md`, `diff.md`, `notes.md`, or `facts.md` unless the user explicitly asks for reasoning, a diff, or a fact trace. All the classification/validation/one-page work in the rules above still happens every run — it just isn't written to disk or narrated at length.
+
+In the chat reply itself, stay short by default: classification if it's a close call, alignment score, one line on what changed and why, one line on unsupported JD asks that were intentionally skipped, confirmation it's one page, and any blocking logistics (deadlines, required attachments, eligibility mismatches). Skip the rest unless asked. If a genuine judgment call needs the user's input (e.g. eligibility, a large content trade-off), flag it — don't bury it in an unread report.
+
+If classification is GENERAL and nothing changes, write no directory at all — just say the base resume is the submission.
+
+`build.sh` deletes latexmk scratch files on success; don't commit or reference them.

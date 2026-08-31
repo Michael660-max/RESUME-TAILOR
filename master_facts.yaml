@@ -1,0 +1,914 @@
+version: 1
+
+purpose: >
+  Verified source-of-truth career fact bank for resume tailoring.
+  These are atomic facts, not optimized resume bullets.
+
+rules:
+  - Generated resume claims must be supported by facts in this file.
+  - Facts from different experiences may not be falsely combined into one experience.
+  - Global Skills may include any verified technology used anywhere in this bank.
+  - Metrics must not be changed or invented.
+  - Broader engineering competencies may be inferred when clearly supported.
+  - Unknown implementation details must not be guessed.
+
+
+candidate:
+  education:
+    institution: University of Toronto Mississauga
+    degree: Bachelor of Science
+    fields:
+      - Computer Science
+      - Statistics
+    start: September 2022
+    expected_graduation: June 2027
+
+
+experiences:
+
+  rbc:
+    employer: Royal Bank of Canada
+    title: Software Developer Intern
+    location: Toronto, Ontario
+    dates:
+      start: May 2026
+      end: December 2026
+
+    facts:
+
+      - id: rbc_001
+        fact: Worked on the new-construction mortgage pre-approval workflow.
+
+      - id: rbc_002
+        fact: Mortgage application data entered through an Angular intake application.
+
+      - id: rbc_003
+        fact: Java Spring Boot services were used in the mortgage workflow.
+
+      - id: rbc_004
+        fact: Camunda was used for workflow orchestration.
+
+      - id: rbc_005
+        fact: Mortgage pre-approval data flowed into downstream advisor CRM systems.
+
+      - id: rbc_006
+        fact: Shipped changes to production as part of an enterprise software engineering team.
+
+      - id: rbc_007
+        fact: Collaborated with software developers, business analysts, designers, and QA.
+
+      - id: rbc_008
+        fact: Participated in sprint planning, code reviews, testing, and software releases.
+
+
+      - id: rbc_009
+        fact: Performed Spring Boot 4 upgrades across multiple repositories and services.
+
+      - id: rbc_010
+        fact: Performed Java 25 upgrades across multiple repositories and services.
+
+      - id: rbc_011
+        fact: Resolved dependency and compatibility problems associated with Spring Boot and Java upgrades.
+
+      - id: rbc_012
+        fact: Used unit tests to validate upgraded services.
+
+      - id: rbc_013
+        fact: Used Postman to validate API and service behavior.
+
+      - id: rbc_014
+        fact: Performed regression testing following migrations and software changes.
+
+      - id: rbc_015
+        fact: Validated and monitored service behavior in development environments.
+
+      - id: rbc_016
+        fact: Validated and monitored service behavior in UAT environments.
+
+
+      - id: rbc_017
+        fact: Worked on an internal LLM-based CI/CD pull-request review workflow.
+
+      - id: rbc_018
+        fact: Built cached dependency maps for source-code repositories.
+
+      - id: rbc_019
+        fact: Dependency mapping supported Java repositories.
+
+      - id: rbc_020
+        fact: Dependency mapping supported Angular repositories.
+
+      - id: rbc_021
+        fact: Dependency mapping supported Python repositories.
+
+      - id: rbc_022
+        fact: Dependency mapping supported React repositories.
+
+      - id: rbc_023
+        fact: Cached dependency maps reduced LLM context retrieval time by up to 70%.
+
+      - id: rbc_024
+        fact: Cached dependency maps reduced repeated reconstruction of repository context for PR analysis.
+
+
+      - id: rbc_025
+        fact: Built an AI interview listening and analysis application.
+
+      - id: rbc_026
+        fact: Used RBC's internal AI gateway.
+
+      - id: rbc_027
+        fact: Application analyzed RBCx interview data.
+
+      - id: rbc_028
+        fact: Application reduced manual interview review effort by 50%.
+
+      - id: rbc_029
+        fact: Project ranked 1st in its use-case category.
+
+      - id: rbc_030
+        fact: Presented the project to 4 RBC vice presidents.
+
+      - id: rbc_031
+        fact: Worked with two business analysts and served as the primary technical contributor to the project.
+
+
+  appficiency:
+    employer: Appficiency
+    title: Software Developer Intern
+    location: Toronto, Ontario
+    dates:
+      start: January 2026
+      end: April 2026
+
+    facts:
+
+      - id: app_001
+        fact: Built an AI-assisted testing platform for Oracle NetSuite development.
+
+      - id: app_002
+        fact: Backend was built using TypeScript and Express.
+
+      - id: app_003
+        fact: Platform used retrieval-augmented generation.
+
+      - id: app_004
+        fact: Retrieved relevant source-code context from Bitbucket repositories.
+
+      - id: app_005
+        fact: Used repository context to generate Oracle NetSuite test cases.
+
+      - id: app_006
+        fact: Reduced test-generation time by approximately 50%.
+
+      - id: app_007
+        fact: Extended the platform across 4 company products.
+
+      - id: app_008
+        fact: Persisted generated tests.
+
+      - id: app_009
+        fact: Persisted prompts.
+
+      - id: app_010
+        fact: Persisted patch history.
+
+      - id: app_011
+        fact: Persisted previous run results.
+
+      - id: app_012
+        fact: Evaluated existing software testing tools as part of the project.
+
+      - id: app_013
+        fact: Delivered 2 project and results presentations.
+
+      - id: app_014
+        fact: Created and delivered 6 feature walkthroughs.
+
+      - id: app_015
+        fact: Produced Confluence documentation, README documentation, and testing instructions.
+
+      - id: app_016
+        fact: Worked with consultants to support adoption of the testing platform.
+
+
+  rws:
+    employer: RWS Hoists & Cranes
+    title: Software Developer Intern
+    location: Scarborough, Ontario
+    dates:
+      start: June 2025
+      end: December 2025
+
+    facts:
+
+      - id: rws_001
+        fact: Built an authenticated internal platform used by engineers and project managers.
+
+      - id: rws_002
+        fact: Frontend used React.
+
+      - id: rws_003
+        fact: Backend used Express.
+
+      - id: rws_004
+        fact: Platform contained more than 33,000 finance and project records.
+
+      - id: rws_005
+        fact: Platform reduced engineer and project-manager information lookup time by approximately 45%.
+
+      - id: rws_006
+        fact: Used PostgreSQL for operational and financial data.
+
+      - id: rws_007
+        fact: Integrated QuickBooks with internal software.
+
+      - id: rws_008
+        fact: Automated sales-related workflows.
+
+      - id: rws_009
+        fact: Automated expense-related workflows.
+
+      - id: rws_010
+        fact: Automated accounting-related workflows.
+
+      - id: rws_011
+        fact: Automated email-related workflows.
+
+      - id: rws_012
+        fact: Modernized 4 legacy internal applications and services.
+
+      - id: rws_013
+        fact: Legacy applications covered logistics workflows.
+
+      - id: rws_014
+        fact: Legacy applications covered media-sharing workflows.
+
+      - id: rws_015
+        fact: Legacy applications covered project-tracking workflows.
+
+      - id: rws_016
+        fact: Worked with MERN applications.
+
+      - id: rws_017
+        fact: Worked with LAMP applications.
+
+      - id: rws_018
+        fact: Worked with applications deployed on GCP.
+
+      - id: rws_019
+        fact: Worked with applications deployed on AWS.
+
+
+  uoft_research:
+    employer: University of Toronto Mississauga
+    title: Research Assistant
+    dates:
+      start: January 2025
+      end: April 2025
+
+    repository: Michael660-max/CCT499-Maker-Space
+
+    facts:
+
+      - id: research_001
+        fact: Led a 6-person development team.
+
+      - id: research_002
+        fact: Built and deployed a public-facing discovery platform for Ontario library makerspaces.
+
+      - id: research_003
+        fact: Platform covered roughly 50% of Ontario libraries.
+
+      - id: research_004
+        fact: Built a 3D map experience using Mapbox GL.
+
+      - id: research_005
+        fact: Implemented location-based search.
+
+      - id: research_006
+        fact: Implemented distance-based filtering.
+
+      - id: research_007
+        fact: Implemented makerspace event browsing.
+
+      - id: research_008
+        fact: Implemented chatbot-assisted project creation workflows.
+
+      - id: research_009
+        fact: Frontend used React.
+
+      - id: research_010
+        fact: Backend used Node.js and Express.
+
+      - id: research_011
+        fact: Backend used PostgreSQL.
+
+      - id: research_012
+        fact: Team used development branches and pull requests.
+
+
+projects:
+
+  agentic_mentor:
+    name: Agentic Project Mentor
+    repository: CSC392-CSC492-Building-AI-ML-systems/AgenticMentor-Winter2026
+    dates:
+      start: January 2026
+      end: April 2026
+
+    facts:
+
+      - id: mentor_001
+        fact: Built a full-stack multi-agent software project-planning application.
+
+      - id: mentor_002
+        fact: System converts rough software ideas into structured requirements.
+
+      - id: mentor_003
+        fact: System generates software architecture artifacts.
+
+      - id: mentor_004
+        fact: System generates implementation task breakdowns and project roadmaps.
+
+      - id: mentor_005
+        fact: System generates UI wireframes and mockups.
+
+      - id: mentor_006
+        fact: System exports generated project plans and artifacts.
+
+      - id: mentor_007
+        fact: Backend uses Python and FastAPI.
+
+      - id: mentor_008
+        fact: Agent orchestration uses LangGraph and LangChain.
+
+      - id: mentor_009
+        fact: Frontend uses TypeScript, Next.js, and React.
+
+      - id: mentor_010
+        fact: Project state is persisted using Supabase and PostgreSQL.
+
+      - id: mentor_011
+        fact: Agents coordinate through shared persistent project state.
+
+      - id: mentor_012
+        fact: Shared state preserves consistency between downstream outputs and earlier project decisions.
+
+      - id: mentor_013
+        fact: A master orchestrator routes requests to specialized agents.
+
+      - id: mentor_014
+        fact: Specialized agents include requirements collection, architecture generation, execution planning, mockup generation, and exporting.
+
+      - id: mentor_015
+        fact: System supports targeted regeneration of individual artifacts instead of rerunning the complete agent chain.
+
+      - id: mentor_016
+        fact: Architecture generation supports Mermaid system diagrams and entity-relationship diagrams.
+
+      - id: mentor_017
+        fact: Mockup generation converts structured wireframe specifications into Excalidraw JSON.
+
+      - id: mentor_018
+        fact: Export workflow produces Markdown and PDF output with an HTML fallback.
+
+      - id: mentor_019
+        fact: Project contains unit, integration, database, export, and vector-store testing.
+
+      - id: mentor_020
+        fact: Firebase Authentication is used for user authentication.
+
+      - id: mentor_021
+        fact: Gemini is used as the primary LLM provider in the current implementation.
+
+      - id: mentor_022
+        fact: Project was proposed through the Linux Foundation and developed with UofT teammates and mentor support.
+
+
+  w27_job_tracker:
+    name: Winter and Spring 2027 SWE Internship Tracker
+    repository: Michael660-max/W27-SWE-INTERNSHIPS
+    type: personal_project
+
+    facts:
+
+      - id: jobs_001
+        fact: Built an automated job discovery and application tracking system for Winter and Spring 2027 software internships and co-ops in Canada and the United States.
+
+      - id: jobs_002
+        fact: System runs automated weekday scouting workflows.
+
+      - id: jobs_003
+        fact: Deterministic discovery ingests roles from Simplify, GitHub internship lists, and company ATS boards.
+
+      - id: jobs_004
+        fact: A secondary discovery layer searches noisier external sources and retains official application URLs.
+
+      - id: jobs_005
+        fact: SQLite is the system's primary structured data store.
+
+      - id: jobs_006
+        fact: Database schema tracks jobs, sources, seen URLs, notifications, application statuses, run history, quarantined candidates, source coverage, and digests.
+
+      - id: jobs_007
+        fact: Job records contain company, exact title, normalized role type, location, term, dates, posting date, application URL, ATS platform, eligibility information, status, application status, and priority score.
+
+      - id: jobs_008
+        fact: Incoming listings are normalized before storage.
+
+      - id: jobs_009
+        fact: Exact duplicate detection uses requisition IDs, canonical URLs, and job fingerprints.
+
+      - id: jobs_010
+        fact: Fuzzy duplicate detection uses RapidFuzz token-set similarity.
+
+      - id: jobs_011
+        fact: Possible duplicates are flagged or quarantined for review rather than silently discarded.
+
+      - id: jobs_012
+        fact: Rediscovered listings accumulate source records rather than being treated as new jobs.
+
+      - id: jobs_013
+        fact: System prefers official ATS and application URLs over lower-quality aggregator URLs.
+
+      - id: jobs_014
+        fact: Freshness labels are based on posting dates and the previous successful live scouting window.
+
+      - id: jobs_015
+        fact: Dry runs do not advance the live freshness window.
+
+      - id: jobs_016
+        fact: System assigns job priority scores.
+
+      - id: jobs_017
+        fact: System assigns alert tiers including apply-now, good-lead, late-discovery, and needs-manual-verification.
+
+      - id: jobs_018
+        fact: Discord notifications are sent only for newly inserted valid open roles.
+
+      - id: jobs_019
+        fact: Source coverage logs identify discovery sources that fail or return zero results.
+
+      - id: jobs_020
+        fact: A quarantine workflow stores unclear, failed, or likely-duplicate candidates.
+
+      - id: jobs_021
+        fact: Generates a human-readable job board from stored data.
+
+      - id: jobs_022
+        fact: Core system is implemented in Python.
+
+      - id: jobs_023
+        fact: Uses httpx for HTTP requests.
+
+      - id: jobs_024
+        fact: Uses BeautifulSoup and lxml for parsing scraped sources.
+
+      - id: jobs_025
+        fact: Uses FastAPI, Uvicorn, and Pydantic.
+
+      - id: jobs_026
+        fact: Uses PyYAML for configuration.
+
+      - id: jobs_027
+        fact: Uses Cursor Automations for scheduled scouting workflows.
+
+
+  realify:
+    name: Realify
+    repository: Michael660-max/Realify
+    ownership: solo_project
+
+    facts:
+
+      - id: realify_001
+        fact: Designed and built Realify independently as a solo project.
+
+      - id: realify_002
+        fact: Converts rough face sketches into realistic face portraits and then into interactive 3D models.
+
+      - id: realify_003
+        fact: Provides a 2D drawing canvas with draw, fill, and erase functionality.
+
+      - id: realify_004
+        fact: Frontend uses React.
+
+      - id: realify_005
+        fact: Frontend uses Three.js for interactive 3D rendering.
+
+      - id: realify_006
+        fact: Initial UI was designed in Figma.
+
+      - id: realify_007
+        fact: Backend uses Python and FastAPI.
+
+      - id: realify_008
+        fact: Personally built the Stable Diffusion and ControlNet image-generation pipeline.
+
+      - id: realify_009
+        fact: Image-generation pipeline uses a ControlNet scribble model.
+
+      - id: realify_010
+        fact: Uses an HED edge detector for ControlNet conditioning.
+
+      - id: realify_011
+        fact: Inference supports CUDA, Apple MPS, and CPU execution paths.
+
+      - id: realify_012
+        fact: ML models are loaded once during FastAPI application startup rather than once per request.
+
+      - id: realify_013
+        fact: Personally built the MediaPipe and Open3D 3D facial reconstruction pipeline.
+
+      - id: realify_014
+        fact: Uses MediaPipe FaceMesh to detect 468 facial landmarks.
+
+      - id: realify_015
+        fact: Uses Delaunay triangulation to construct facial mesh connectivity.
+
+      - id: realify_016
+        fact: Samples colors from the generated portrait and maps them onto mesh vertices.
+
+      - id: realify_017
+        fact: Uses Open3D for triangle-mesh and point-cloud operations.
+
+      - id: realify_018
+        fact: Reconstruction mirrors facial geometry and combines it with additional geometry to construct a complete head.
+
+      - id: realify_019
+        fact: Reconstruction samples a dense point cloud.
+
+      - id: realify_020
+        fact: Performs Poisson surface reconstruction.
+
+      - id: realify_021
+        fact: Uses density-based filtering to remove low-density mesh artifacts.
+
+      - id: realify_022
+        fact: Personally built the React and Three.js application around the ML and reconstruction pipelines.
+
+      - id: realify_023
+        fact: Implemented application-state transitions between drawing, 2D generation, and 3D reconstruction.
+
+      - id: realify_024
+        fact: Implemented Three.js cleanup that disposes geometry, materials, and texture maps when replacing rendered models.
+
+
+  scale:
+    name: SCALE
+    repository: Michael660-max/SCALE
+
+    facts:
+
+      - id: scale_001
+        fact: Built a service-oriented backend system in Java.
+
+      - id: scale_002
+        fact: Personally implemented the project's Java services and load-testing components.
+
+      - id: scale_003
+        fact: System contains separate UserService, ProductService, and OrderService components.
+
+      - id: scale_004
+        fact: Services expose HTTP endpoints using Java's HttpServer.
+
+      - id: scale_005
+        fact: Service addresses and ports are loaded from configuration.
+
+      - id: scale_006
+        fact: OrderService communicates with separate user and product services.
+
+      - id: scale_007
+        fact: Services use MongoDB for persistence.
+
+      - id: scale_008
+        fact: MongoDB is provisioned using Docker Compose.
+
+      - id: scale_009
+        fact: MongoDB uses a Docker volume for persistent storage.
+
+      - id: scale_010
+        fact: OrderService uses a fixed-size request-processing thread pool based on available processors.
+
+      - id: scale_011
+        fact: OrderService uses ConcurrentHashMap caches for user and product information.
+
+      - id: scale_012
+        fact: Implemented service shutdown and restart endpoints.
+
+      - id: scale_013
+        fact: Bash tooling compiles and starts the individual Java services.
+
+      - id: scale_014
+        fact: Bash tooling starts the MongoDB Docker container when required.
+
+      - id: scale_015
+        fact: Python tooling drives service workloads.
+
+      - id: scale_016
+        fact: Built a multithreaded Python HTTP load generator.
+
+      - id: scale_017
+        fact: Load generator supports configurable request rates and thread counts.
+
+      - id: scale_018
+        fact: Built a Python load balancer to distribute requests across service instances.
+
+      - id: scale_019
+        fact: Deployed the project across 4 virtual machines.
+
+      - id: scale_020
+        fact: Tested the system at more than 300 requests per second.
+
+      - id: scale_021
+        fact: Repository contains automated testing and test-running tooling.
+
+
+  fruit_classifier:
+    name: Fruit Classifier
+    type: university_machine_learning_project
+
+    facts:
+
+      - id: fruit_001
+        fact: Built a machine-learning classifier that predicted fruit categories from student questionnaire responses.
+
+      - id: fruit_002
+        fact: Input data was collected from students through Google Forms.
+
+      - id: fruit_003
+        fact: Worked in a team of 4 UofT students.
+
+      - id: fruit_004
+        fact: Implemented a Random Forest model.
+
+      - id: fruit_005
+        fact: Implemented a neural-network model.
+
+      - id: fruit_006
+        fact: Implemented a k-nearest-neighbours model.
+
+      - id: fruit_007
+        fact: Implemented a logistic-regression model.
+
+      - id: fruit_008
+        fact: Neural-network classifier achieved more than 94% test accuracy.
+
+      - id: fruit_009
+        fact: Neural-network result was the highest-performing result among more than 50 student groups.
+
+      - id: fruit_010
+        fact: Used Python and Google Colab.
+
+      - id: fruit_011
+        fact: Used GitHub for version control.
+
+
+  synthex:
+    name: Synthex
+    type: speech_controlled_document_editor
+
+    facts:
+
+      - id: synthex_001
+        fact: Built a document editor that can be controlled through spoken input.
+
+      - id: synthex_002
+        fact: Used Python speech-recognition tooling.
+
+      - id: synthex_003
+        fact: Used Hugging Face NLP tooling.
+
+      - id: synthex_004
+        fact: Used custom small language and classification models to classify spoken document-editing commands.
+
+      - id: synthex_005
+        fact: Personally owned most of the project's LLM and NLP-related implementation.
+
+      - id: synthex_006
+        fact: Worked substantially on the language-processing and command-classification portions of the system.
+
+      - id: synthex_007
+        fact: Frontend used React.
+
+      - id: synthex_008
+        fact: Backend used Python and FastAPI.
+
+      - id: synthex_009
+        fact: Used PostgreSQL for persistence.
+
+      - id: synthex_010
+        fact: Team contained approximately 5 to 7 people.
+
+      - id: synthex_011
+        fact: Team used GitHub for version control.
+
+      - id: synthex_012
+        fact: Team used Jira for project management and backlog tracking.
+
+      - id: synthex_013
+        fact: Team used recurring standups and sprint-based development.
+
+
+  unix_shell:
+    name: Unix Shell
+
+    facts:
+
+      - id: shell_001
+        fact: Designed and developed a shell replicating core Unix shell behavior.
+
+      - id: shell_002
+        fact: Implemented foreground process execution.
+
+      - id: shell_003
+        fact: Implemented background process execution.
+
+      - id: shell_004
+        fact: Implemented command piping.
+
+      - id: shell_005
+        fact: Implemented input and output redirection.
+
+      - id: shell_006
+        fact: Implemented signal handling.
+
+      - id: shell_007
+        fact: Project was implemented in C.
+
+      - id: shell_008
+        fact: Used Makefile-based build and testing workflows.
+
+
+  multiplayer_game:
+    name: Multiplayer Networked Game
+
+    facts:
+
+      - id: multiplayer_001
+        fact: Designed and implemented a multiplayer game in C.
+
+      - id: multiplayer_002
+        fact: Implemented server hosting.
+
+      - id: multiplayer_003
+        fact: Implemented network communication through port connections.
+
+      - id: multiplayer_004
+        fact: Implemented online chat-room functionality.
+
+      - id: multiplayer_005
+        fact: Developed in a Unix environment.
+
+      - id: multiplayer_006
+        fact: Used Vim during development.
+
+
+  icp_blockchain:
+    name: DMike Token and OpenD NFT Marketplace
+
+    repositories:
+      - Michael660-max/DMike
+      - Michael660-max/OpenD
+
+    facts:
+
+      - id: icp_001
+        fact: Built a custom cryptocurrency/token using Motoko on the Internet Computer Protocol.
+
+      - id: icp_002
+        fact: Token state is stored through an Internet Computer canister.
+
+      - id: icp_003
+        fact: Implemented wallet and token balance lookup.
+
+      - id: icp_004
+        fact: Implemented token transfers between principals and wallets.
+
+      - id: icp_005
+        fact: Implemented a faucet/free-token claim flow.
+
+      - id: icp_006
+        fact: Built a React frontend for interacting with the token.
+
+      - id: icp_007
+        fact: Built a separate NFT marketplace using Motoko and Internet Computer canisters.
+
+      - id: icp_008
+        fact: Marketplace supports NFT minting.
+
+      - id: icp_009
+        fact: Marketplace supports listing NFTs for sale.
+
+      - id: icp_010
+        fact: Marketplace supports transferring NFT ownership.
+
+      - id: icp_011
+        fact: Users can browse NFTs listed by other users.
+
+      - id: icp_012
+        fact: Users can view their NFT collection.
+
+      - id: icp_013
+        fact: DMike tokens are used as marketplace currency.
+
+      - id: icp_014
+        fact: Used dfx to run and deploy Internet Computer canisters.
+
+
+skills:
+
+  languages:
+    - Java
+    - Python
+    - TypeScript
+    - JavaScript
+    - SQL
+    - C
+    - C++
+    - Bash
+    - Motoko
+
+  backend:
+    - Spring Boot
+    - Node.js
+    - Express
+    - FastAPI
+    - Camunda
+    - HTTP API development
+    - backend service development
+
+  data:
+    - PostgreSQL
+    - MongoDB
+    - MySQL
+    - SQLite
+    - Supabase
+
+  frontend:
+    - React
+    - Angular
+    - Next.js
+    - JavaFX
+    - jQuery
+    - Mapbox GL
+    - Three.js
+
+  ai_ml:
+    - LLM application development
+    - retrieval-augmented generation
+    - LangChain
+    - LangGraph
+    - agentic systems
+    - Hugging Face
+    - PyTorch
+    - Stable Diffusion
+    - ControlNet
+    - MediaPipe
+    - Open3D
+    - machine-learning classification
+    - computer vision
+    - generative AI
+
+  systems:
+    - service-oriented architecture
+    - inter-service HTTP communication
+    - concurrency
+    - multithreading
+    - load testing
+    - Unix process management
+    - signals
+    - pipes
+    - I/O redirection
+    - networked applications
+
+  testing:
+    - unit testing
+    - regression testing
+    - Postman
+    - Jest
+    - pytest
+    - UAT validation
+    - load testing
+
+  devops_cloud:
+    - Git
+    - GitHub
+    - Bitbucket
+    - GitHub Actions
+    - Docker
+    - Docker Compose
+    - Linux
+    - Bash
+    - AWS
+    - GCP
+
+  other:
+    - QuickBooks integration
+    - Firebase Authentication
+    - Internet Computer Protocol
+    - dfx
+    - Excalidraw
+    - Mermaid
+    - Figma

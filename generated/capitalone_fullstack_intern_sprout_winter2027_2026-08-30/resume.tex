@@ -1,0 +1,187 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{graphicx}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \ifx&#3&\else \textit{\small#3} & \fi
+      \ifx&#4&\else \textit{\small #4} \\ \fi
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[itemsep=1.5pt, topsep=5pt, parsep=0pt, partopsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Michael Chang} \\ \vspace{1pt}
+    \small 416-474-0658 $|$
+    \href{https://www.linkedin.com/in/mchang2004}{\underline{linkedin.com/in/mchang2004}} $|$
+    \href{https://github.com/Michael660-max}{\underline{github.com/Michael660-max}} $|$
+    \href{mailto:michaelchangg2004@gmail.com}{\underline{michaelchangg2004@gmail.com}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Toronto}{Mississauga, Ontario}
+      {Bachelor of Science in Computer Science and Statistics}{Sept 2022 -- June 2027}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+\resumeSubheading
+  {Software Developer Intern}{May 2026 -- Dec 2026}
+  {Royal Bank of Canada (RBC)}{Toronto, ON}
+  \resumeItemListStart
+    \resumeItem{Shipped production features for new-construction mortgage pre-approval, moving data from an Angular intake app through Java Spring Boot services and Camunda workflow orchestration into downstream advisor CRM systems.}
+    \resumeItem{Automated pull-request review in a CI/CD workflow, cutting LLM context retrieval by up to \textbf{70\%} with cached dependency maps across Java, Angular, Python, and React repositories.}
+    \resumeItem{Upgraded multiple Java services to \textbf{Java 25} and \textbf{Spring Boot 4}, validating each migration with unit tests, Postman, and regression testing in dev and UAT environments.}
+    \resumeItem{Built an AI interview listener on RBC's internal AI gateway that cut manual review effort by \textbf{50\%}, ranked \textbf{1st} in its use-case category, and presented it to \textbf{4} vice presidents.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Software Developer Intern}{Jan 2026 -- April 2026}
+  {Appficiency}{Toronto, ON}
+  \resumeItemListStart
+    \resumeItem{Reduced Oracle NetSuite test generation time by \textbf{50\%} by building a TypeScript/Express platform that generated test cases from Bitbucket repository context, extended across \textbf{4 company products}.}
+    \resumeItem{Drove consultant adoption by evaluating existing testing tools, delivering \textbf{2} results presentations and \textbf{6 feature walkthroughs}, and writing Confluence, README, and testing documentation.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Software Developer Intern}{June 2025 -- Dec 2025}
+  {RWS Hoists \& Cranes}{Scarborough, ON}
+  \resumeItemListStart
+    \resumeItem{Reduced engineer and PM lookup time by \textbf{45\%} by building an authenticated React/Express internal platform over \textbf{33k+} PostgreSQL finance and project records.}
+    \resumeItem{Automated sales, expense, accounting, and email workflows by integrating QuickBooks with PostgreSQL, and modernized \textbf{4 legacy internal services} across MERN and LAMP stacks on AWS and GCP.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Research Assistant}{Jan 2025 -- April 2025}
+  {University of Toronto}{Mississauga, ON}
+  \resumeItemListStart
+    \resumeItem{Led a \textbf{6-person team} to deploy a public-facing React, Node.js, and PostgreSQL platform covering roughly \textbf{50\%} of Ontario libraries, with Mapbox GL search, distance filtering, and event browsing.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\href{https://github.com/Michael660-max/SCALE}{\textbf{\underline{SCALE}}} $|$ \emph{Java, MongoDB, Docker Compose, Python, Bash}}{}
+\resumeItemListStart
+    \resumeItem{Built a service-oriented Java backend of separate User, Product, and Order services integrating over configurable HTTP APIs, persisting to MongoDB provisioned via Docker Compose.}
+    \resumeItem{Load-tested the services at over \textbf{300 requests/second} across \textbf{4 virtual machines} using a multithreaded Python load generator and load balancer, with a processor-sized thread pool and caching.}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+{\href{https://github.com/CSC392-CSC492-Building-AI-ML-systems/AgenticMentor-Winter2026}{\textbf{\underline{Agentic Project Mentor}}} $|$ \emph{TypeScript, Next.js, React, Python, FastAPI, Supabase}}{Jan 2026 -- April 2026}
+\resumeItemListStart
+    \resumeItem{Built a full-stack planning tool with a TypeScript/Next.js frontend and Python/FastAPI backend that turns rough software ideas into requirements, architecture diagrams, and task breakdowns.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in,label={}]
+    \small{\item{
+     \textbf{Languages:} JavaScript, TypeScript, Java, Python, SQL, C, C++, Bash \\
+     \textbf{Backend/Data:} Node.js, Express, Spring Boot, FastAPI, Camunda, HTTP APIs, PostgreSQL, MySQL, MongoDB \\
+     \textbf{Frontend:} React, Angular, Next.js, jQuery, Mapbox GL \\
+     \textbf{Cloud/Testing:} AWS, GCP, Docker, Linux, Git, GitHub Actions, unit testing, regression testing, Postman, Jest
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

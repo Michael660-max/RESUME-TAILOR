@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "label": "base",
+    "description": "Current resume encoded as structured content. Baseline for all tailoring diffs."
+  },
+  "experience": [
+    {
+      "title": "Software Developer Intern",
+      "dates": "May 2026 -- Dec 2026",
+      "org": "Royal Bank of Canada (RBC)",
+      "location": "Toronto, ON",
+      "bullets": [
+        {
+          "text": "Enabled new-construction mortgage pre-approval data to flow from Angular intake through Java Spring Boot and Camunda into downstream advisor CRM systems.",
+          "facts": ["rbc_001", "rbc_002", "rbc_003", "rbc_004", "rbc_005"]
+        },
+        {
+          "text": "Shipped production updates in an enterprise Agile team by collaborating with developers, business analysts, designers, and QA across sprint planning, code reviews, testing, and releases.",
+          "facts": ["rbc_006", "rbc_007", "rbc_008"]
+        },
+        {
+          "text": "Reduced LLM context retrieval for a CI/CD PR reviewer workflow by up to \\textbf{70\\%} by building cached dependency maps across Java, Angular, Python, and React repositories.",
+          "facts": ["rbc_017", "rbc_018", "rbc_019", "rbc_020", "rbc_021", "rbc_022", "rbc_023", "rbc_024"]
+        },
+        {
+          "text": "Built an AI interview listener using RBC's internal AI gateway, reducing RBCx interview review effort by \\textbf{50\\%}; ranked \\textbf{1st} in its use-case category and presented to \\textbf{4} RBC vice presidents.",
+          "facts": ["rbc_025", "rbc_026", "rbc_027", "rbc_028", "rbc_029", "rbc_030"]
+        }
+      ]
+    },
+    {
+      "title": "Software Developer Intern",
+      "dates": "Jan 2026 -- April 2026",
+      "org": "Appficiency",
+      "location": "Toronto, ON",
+      "bullets": [
+        {
+          "text": "Reduced Oracle NetSuite test generation time by \\textbf{50\\%} by building a TypeScript/Express RAG platform that generated tests from Bitbucket repository context.",
+          "facts": ["app_001", "app_002", "app_003", "app_004", "app_005", "app_006"]
+        },
+        {
+          "text": "Extended the AI testing platform across \\textbf{4 company products} by persisting generated tests, prompts, patch history, and prior run results.",
+          "facts": ["app_007", "app_008", "app_009", "app_010", "app_011"]
+        },
+        {
+          "text": "Drove consultant adoption by evaluating existing testing tools, delivering \\textbf{2} project/results presentations, and packaging \\textbf{6 feature walkthroughs} with Confluence docs, README, and testing instructions.",
+          "facts": ["app_012", "app_013", "app_014", "app_015", "app_016"]
+        }
+      ]
+    },
+    {
+      "title": "Software Developer Intern",
+      "dates": "June 2025 -- Dec 2025",
+      "org": "RWS Hoists \\& Cranes",
+      "location": "Scarborough, ON",
+      "bullets": [
+        {
+          "text": "Reduced engineer and PM lookup time by \\textbf{45\\%} by building an authenticated React/Express dashboard with over \\textbf{33k} finance and project records.",
+          "facts": ["rws_001", "rws_002", "rws_003", "rws_004", "rws_005"]
+        },
+        {
+          "text": "Integrated QuickBooks syncs with PostgreSQL to automate sales, expense, accounting, and emailing.",
+          "facts": ["rws_006", "rws_007", "rws_008", "rws_009", "rws_010", "rws_011"]
+        },
+        {
+          "text": "Modernized \\textbf{4 legacy internal services} across logistics, media sharing, and project tracking by shipping large-scale feature upgrades across MERN and LAMP applications on GCP/AWS.",
+          "facts": ["rws_012", "rws_013", "rws_014", "rws_015", "rws_016", "rws_017", "rws_018", "rws_019"]
+        }
+      ]
+    },
+    {
+      "title": "Research Assistant",
+      "dates": "Jan 2025 -- April 2025",
+      "org": "University of Toronto",
+      "location": "Mississauga, ON",
+      "bullets": [
+        {
+          "text": "Led a \\textbf{6-person team} to deploy a public-facing 3D discovery platform for Ontario library makerspaces, covering roughly \\textbf{50\\%} of Ontario libraries.",
+          "facts": ["research_001", "research_002", "research_003", "research_004"]
+        },
+        {
+          "text": "Built Mapbox GL 3D search, distance filtering, event browsing, and chatbot-assisted project creation workflows to help users discover Ontario library makerspaces.",
+          "facts": ["research_004", "research_005", "research_006", "research_007", "research_008"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Agentic Project Mentor",
+      "url": "https://github.com/CSC392-CSC492-Building-AI-ML-systems/AgenticMentor-Winter2026",
+      "tech": "Python, TypeScript, React, LangGraph, FastAPI, Supabase",
+      "dates": "Jan 2026 -- April 2026",
+      "bullets": [
+        {
+          "text": "Built an agentic planning tool that converts rough software ideas into requirements, architecture diagrams, task breakdowns, UI wireframes, and exportable plans.",
+          "facts": ["mentor_001", "mentor_002", "mentor_003", "mentor_004", "mentor_005", "mentor_006"]
+        },
+        {
+          "text": "Coordinated LangGraph agents through shared Supabase/PostgreSQL state to preserve consistency across outputs, delivering the \\textbf{Linux Foundation-proposed} project with UofT teammates and mentor support.",
+          "facts": ["mentor_008", "mentor_010", "mentor_011", "mentor_012", "mentor_022"]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Languages",
+      "items": "Java, Python, TypeScript, JavaScript, SQL, C, C++"
+    },
+    {
+      "label": "Backend/Data",
+      "items": "Spring Boot, Node.js, Express, FastAPI, Camunda, PostgreSQL, MySQL, MongoDB, Supabase"
+    },
+    {
+      "label": "Frontend",
+      "items": "React, Angular, Next.js, Jest, jQuery, Mapbox GL"
+    },
+    {
+      "label": "AI/ML \\& Tools",
+      "items": "LangChain, LangGraph, RAG, Git, Docker, Linux, Bash, GitHub Actions, Bitbucket, AWS, GCP"
+    }
+  ]
+}
