@@ -163,7 +163,7 @@
       "name": "SCALE",
       "url": "https://github.com/Michael660-max/SCALE",
       "tech": "Java, MongoDB, Docker Compose, Python, Bash",
-      "dates": "",
+      "dates": "Sept 2025 -- Dec 2025",
       "bullets": [
         {
           "text": "Built a service-oriented Java backend of separate User, Product, and Order services integrating over configurable HTTP APIs, persisting to MongoDB provisioned via Docker Compose.",

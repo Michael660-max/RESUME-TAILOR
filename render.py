@@ -82,7 +82,11 @@ def build_identity_index(facts: dict) -> tuple[dict, dict]:
         }
     projects = {}
     for key, block in (facts.get("projects") or {}).items():
-        projects[norm(block.get("name", key))] = block
+        name = block.get("name", key)
+        projects[norm(name)] = {
+            "name": name,
+            "dates": block.get("dates") or {},
+        }
     return experiences, projects
 
 
@@ -186,8 +190,22 @@ def validate(content: dict, facts: dict, strict: bool) -> list[str]:
         name = entry.get("name", "")
         where = f"project[{name}]"
         key = norm(name)
-        if not any(key in pk or pk in key for pk in projects if pk):
+        match = None
+        for pk, block in projects.items():
+            if pk and (pk in key or key in pk):
+                match = block
+                break
+        if match is None:
             errors.append(f"{where}: project not present in master_facts.yaml")
+        else:
+            fact_dates = match["dates"]
+            if fact_dates:
+                fact_date_str = f"{fact_dates.get('start', '')} {fact_dates.get('end', '')}"
+                entry_dates = entry.get("dates", "")
+                if entry_dates and month_year_pairs(entry_dates) != month_year_pairs(fact_date_str):
+                    errors.append(
+                        f"{where}: dates '{entry_dates}' != fact bank '{fact_date_str.strip()}'"
+                    )
         check_bullets(entry.get("bullets"), where)
 
     verified_skills = {norm(s) for group in (facts.get("skills") or {}).values() for s in group}

@@ -390,6 +390,9 @@ projects:
     name: Winter and Spring 2027 SWE Internship Tracker
     repository: Michael660-max/W27-SWE-INTERNSHIPS
     type: personal_project
+    dates:
+      start: May 2026
+      end: August 2026
 
     facts:
 
@@ -479,6 +482,9 @@ projects:
     name: Realify
     repository: Michael660-max/Realify
     ownership: solo_project
+    dates:
+      start: January 2026
+      end: April 2026
 
     facts:
 
@@ -558,6 +564,9 @@ projects:
   scale:
     name: SCALE
     repository: Michael660-max/SCALE
+    dates:
+      start: September 2025
+      end: December 2025
 
     facts:
 
@@ -628,6 +637,9 @@ projects:
   fruit_classifier:
     name: Fruit Classifier
     type: university_machine_learning_project
+    dates:
+      start: January 2025
+      end: April 2025
 
     facts:
 
@@ -668,6 +680,9 @@ projects:
   synthex:
     name: Synthex
     type: speech_controlled_document_editor
+    dates:
+      start: September 2024
+      end: December 2024
 
     facts:
 
@@ -713,6 +728,9 @@ projects:
 
   unix_shell:
     name: Unix Shell
+    dates:
+      start: September 2024
+      end: December 2024
 
     facts:
 
@@ -743,6 +761,9 @@ projects:
 
   multiplayer_game:
     name: Multiplayer Networked Game
+    dates:
+      start: September 2024
+      end: December 2024
 
     facts:
 
@@ -767,6 +788,9 @@ projects:
 
   icp_blockchain:
     name: DMike Token and OpenD NFT Marketplace
+    dates:
+      start: January 2025
+      end: April 2025
 
     repositories:
       - Michael660-max/DMike
