@@ -3,11 +3,52 @@ description: Resume tailoring workflow — classify the JD before changing anyth
 alwaysApply: true
 ---
 
+# Priority order
+
+When a tradeoff isn't obvious, resolve it in this order. Higher wins:
+
+1. Truthfulness
+2. Strength of candidate signal
+3. Relevance to the specific role
+4. Technical depth
+5. Quantifiable impact
+6. ATS / recruiter terminology alignment
+7. Conciseness
+8. One-page readability
+
+Never sacrifice a higher item for a lower one — e.g. never trade truthfulness for ATS keyword alignment, never trade candidate signal for conciseness.
+
+# Fabrication boundaries
+
+Never fabricate or exaggerate: technologies, frameworks, metrics, scale, users, responsibilities, leadership, ownership, business outcomes, deployment environments, dates, titles, employers, or implementation details. Every claim must be supported by `master_facts.yaml`. Unknown is always better than fabricated — if something can't be clearly supported, rewrite or remove it, never guess.
+
+## Allowed inference — MAY
+
+1. Rephrase verified facts.
+2. Combine multiple related verified facts into one bullet.
+3. Infer broader engineering competencies from concrete implementations.
+4. Surface a verified technology in Skills even if it came from a different project than the selected bullets.
+5. Match concepts when a JD says "X or similar".
+6. Use JD terminology when it truthfully describes the same underlying work.
+7. Prefer abstractions ("database-backed services", "backend APIs", "service-oriented architecture") when supported by the underlying facts.
+8. Reorder verified skills and accomplishments based on role relevance.
+
+## Not allowed — MAY NOT
+
+1. Replace one verified technology with an unverified one because the JD mentions it (e.g. PostgreSQL → MongoDB).
+2. Claim a technology because something adjacent is present (e.g. Kubernetes because Docker experience exists).
+3. Claim a technology because a related concept is understood (e.g. Kafka because messaging concepts are understood).
+4. Move a technology from one experience into another experience where it wasn't actually used.
+5. Invent a metric because the bullet would sound stronger.
+6. Convert team ownership into individual ownership unless explicitly supported.
+
 # Step 0: Classify the JD before tailoring
 
 The objective is NOT a different resume for every job. It is the **strongest** resume for every job. Sometimes that means **zero changes**.
 
-Classify every JD first, and state the classification in `analysis.md`:
+While reading the JD, determine (internally — doesn't need to be written down unless asked): company, exact role, role category, primary responsibilities, required vs. preferred skills, domain, engineering themes, repeated terminology, and what distinguishes a strong candidate from a merely qualified one. Don't just count keywords — ask "what kind of engineer is this team trying to hire?"
+
+Then classify:
 
 ## 1. GENERAL
 Broad SWE hiring, little team-specific specialization. Signals: "hiring across all our teams", generic language list ("Python, Java, or C++"), fundamentals-only asks (algorithms, data structures, OOP), no named internal stack.
@@ -39,12 +80,113 @@ If no, revert it. Concretely, under GENERAL do **not**:
 
 Adding a genuinely missing dimension (e.g. a systems project when the base shows none) can still qualify — but only if what it displaces is weaker *in general*, not just less on-theme.
 
+# Alignment scoring
+
+Internally bucket JD concepts as: **matched** (already represented strongly), **supported but underrepresented** (fact bank proves it, base resume undersells it — the prime tailoring opportunities), or **unsupported** (JD wants it, fact bank doesn't have it — never add these merely for keyword coverage). Produce a 0–100 internal heuristic alignment score for base and tailored. This is our own heuristic only — never imply it's a real employer ATS score.
+
+# Experience and project selection by role category
+
+Different roles should genuinely produce different resumes. Don't force every project into every resume. As a guide for this candidate's fact bank:
+
+- **AI/ML, applied AI:** Agentic Mentor, Realify, Fruit Classifier (classical ML when relevant)
+- **Backend/platform:** RBC Java/Spring work, Java 25/Spring Boot 4 modernization, SCALE, RWS backend/data platform, job tracker architecture when appropriate
+- **Infrastructure/distributed systems:** SCALE, production Java services, load testing, service communication, Docker/Linux, job tracker reliability/dedup architecture
+- **Geospatial/maps:** UofT Mapbox work, spatial filtering/search, backend/data systems
+- **AI + graphics/multimodal:** Realify, Agentic Mentor, LLM/RAG work
+- **Blockchain:** DMike/OpenD only when actually relevant
+
+# Canonical vs. detailed facts
+
+For major experiences with many available facts (e.g. RBC, which has both broad summary facts and granular implementation-level facts like `rbc_fullstack_*`, `rbc_camunda_*`, `rbc_migration_*`), distinguish:
+
+- **Canonical representation** — the concise bullet that communicates engineering scope, ownership, impact, and technical breadth without ticket-level detail.
+- **Detailed implementation facts** — granular facts about specific tickets, layers touched, or implementation steps.
+
+Rules:
+
+- **GENERAL role:** prefer the canonical, concise bullet. Do not expose unnecessary ticket-level implementation detail just because more facts exist in the bank.
+- **TARGETABLE role:** selectively surface detailed facts only when they materially strengthen alignment with the JD.
+- Do not make a general resume more technically verbose merely because more facts are available.
+
+# How to write a bullet
+
+Spirit of Google's XYZ method — *Accomplished X, measured by Y, by doing Z* — but don't mechanically force every bullet into identical syntax. A strong bullet generally communicates:
+
+- what was built, changed, or improved
+- technical implementation
+- measurable impact or scale, where available
+- why the work mattered
+
+Prefer strong verbs: Built, Designed, Developed, Implemented, Reduced, Optimized, Migrated, Automated, Integrated, Scaled, Led.
+
+Avoid filler: Worked on, Helped with, Responsible for, Utilized, Leveraged.
+
+Preserve metrics exactly — never round, invent, or drop a hedge word (e.g. "approximately", "up to") that's in the source fact. Never weaken a strong bullet just to wedge in a keyword.
+
+# Skills section policy
+
+Skills may be selected and reordered from verified technologies in the fact bank; never add an unsupported one. Skills is **global experience** — a technology doesn't have to appear in the selected bullets to be listed, as long as it's verified somewhere in the fact bank. Prefer skills relevant to the current JD.
+
+# ATS terminology mapping
+
+Use JD wording only where it truthfully describes an existing fact — never adopt a JD term just because it appears in the posting.
+
+- JD says "REST APIs", fact bank has "implemented HTTP API endpoints" → "REST API" is fine only if the implementation actually qualifies (e.g. resource-oriented, standard verbs). Otherwise say "HTTP API".
+- JD says "service-oriented architecture", fact bank has separate services communicating over HTTP → this wording is appropriate.
+- JD says "distributed systems" — a multi-service or multi-machine project may be *related*, but never imply large-scale production distributed-systems ownership the facts don't support. Use strong, defensible wording instead (e.g. "load-tested across N virtual machines" rather than claiming "distributed systems").
+
+The goal is better representation of real skills, never the appearance of a fictional one. When in doubt, use the fact bank's own phrasing over the JD's.
+
+# ATS readability review
+
+Before finalizing, check the rendered resume like an ATS parser and a recruiter would:
+
+- single-column, no unnecessary tables, no text boxes, no graphics carrying essential information, no unusual formatting
+- standard section headings, parsable text, consistent titles/dates
+- important *supported* JD terminology is present
+- no keyword stuffing
+
+Never claim to reproduce any specific company's actual ATS — this is a readability heuristic, not a simulation.
+
+# The fixed template
+
+`resume_template.tex` is the formatting source of truth. Never redesign it and never overwrite it. Content slots (experience bullets, project bullets, project selection, Skills) may change; these may not, automatically: margins, fonts, font sizes, line spacing, section spacing, formatting macros, headings, contact information, employer names, job titles, dates. Prefer structured content (`resume_content.json`) plus deterministic rendering (`render.py`) over manually editing LaTeX.
+
 # Every run must still
 
 - cite fact IDs per bullet and pass `python3 render.py <content.json> --check-only`
+- verify every technology, metric, implementation claim, ownership claim, scale claim, and outcome against the cited facts before rendering
 - render through `resume_template.tex` (never overwrite it) via `render.py`
 - compile and verify exactly one page via `./build.sh <dir>`
-- fix overflow in content only — never fonts, margins, or spacing
+
+# Overflow: fix content, in this order
+
+If the resume renders to more than one page, fix content — never formatting. Try in order:
+
+1. Remove unnecessary wording.
+2. Shorten the lowest-value tailored bullet.
+3. Use a stronger, shorter wording variant.
+4. Restore a shorter base bullet where appropriate.
+5. Remove the lowest-value bullet.
+
+Never solve overflow by: reducing font size, reducing margins, changing spacing macros, shrinking section gaps, or redesigning the template.
+
+# Final quality gate
+
+Before accepting a tailored resume, check it against the base:
+
+1. Is the tailored version actually stronger?
+2. Does the first half of the page communicate the right candidate story?
+3. Are the most relevant accomplishments prominent?
+4. Did a much stronger accomplishment get removed for a small keyword gain?
+5. Are there generic bullets?
+6. Are supported JD keywords still missing?
+7. Is anything keyword-stuffed?
+8. Did any rewritten bullet become less clear?
+9. Is every claim defensible in an interview?
+10. Is the PDF exactly one page?
+
+**If tailoring doesn't improve a section, preserve the original.**
 
 # Artifacts: the deliverable is the PDF
 
@@ -56,10 +198,14 @@ The user wants the final PDF for the application, not a paper trail. By default,
 | `resume_content.json` | the content, with fact IDs on every bullet (needed for validation, not for the user to read) |
 | `resume.tex`, `resume.pdf` | rendered + compiled |
 
-Do **not** write `analysis.md`, `strategy.md`, `validation.md`, `diff.md`, `notes.md`, or `facts.md` unless the user explicitly asks for reasoning, a diff, or a fact trace. All the classification/validation/one-page work in the rules above still happens every run — it just isn't written to disk or narrated at length.
+Do **not** write `analysis.md`, `strategy.md`, `validation.md`, `diff.md`, `notes.md`, or `facts.md` unless the user explicitly asks for reasoning, a diff, or a fact trace. All the classification/validation/quality-gate work above still happens every run — it just isn't written to disk or narrated at length by default.
 
-In the chat reply itself, stay short by default: classification if it's a close call, alignment score, one line on what changed and why, one line on unsupported JD asks that were intentionally skipped, confirmation it's one page, and any blocking logistics (deadlines, required attachments, eligibility mismatches). Skip the rest unless asked. If a genuine judgment call needs the user's input (e.g. eligibility, a large content trade-off), flag it — don't bury it in an unread report.
+Never overwrite a prior application's directory on a new tailoring run — each application gets its own directory and keeps its own PDF, since the user may still need it. (Explicit user requests to clean up duplicates/abandoned attempts, like deduping two runs for the same job, are a separate, deliberate action — not the default.)
 
 If classification is GENERAL and nothing changes, write no directory at all — just say the base resume is the submission.
 
 `build.sh` deletes latexmk scratch files on success; don't commit or reference them.
+
+# Final report
+
+After a tailoring run, report concisely: final PDF path, base alignment score, tailored alignment score, experiences/projects selected, major bullets added/removed/rewritten, important supported keywords surfaced, important unsupported JD requirements intentionally omitted, confirmation claims were validated, confirmation the PDF is exactly one page. Skip the rest unless asked. If a genuine judgment call needs the user's input (e.g. an eligibility mismatch, a large content trade-off), flag it clearly — don't bury it in an unread report.

@@ -133,6 +133,122 @@ experiences:
         fact: Worked with two business analysts and served as the primary technical contributor to the project.
 
 
+      # ------------------------------------------------------------
+      # RBC - detailed full-stack mortgage work (builder information)
+      # ------------------------------------------------------------
+
+      - id: rbc_fullstack_001
+        fact: Worked across both frontend and backend layers of RBC's mortgage pre-approval platform.
+
+      - id: rbc_fullstack_002
+        fact: Implemented a full-stack feature supporting builder information for new-construction mortgage pre-approval applications.
+
+      - id: rbc_fullstack_003
+        fact: Extracted builder information from URL query parameters in the Angular frontend.
+
+      - id: rbc_fullstack_004
+        fact: Updated Angular application state to retain builder information throughout the frontend workflow.
+
+      - id: rbc_fullstack_005
+        fact: Implemented frontend validation associated with builder information.
+
+      - id: rbc_fullstack_006
+        fact: Added or updated frontend tests for the builder-information feature.
+
+      - id: rbc_fullstack_007
+        fact: Propagated builder information through multiple Java Spring Boot backend layers.
+
+      - id: rbc_fullstack_008
+        fact: Propagated builder information through Camunda workflow processing.
+
+      - id: rbc_fullstack_009
+        fact: Persisted builder information in backend storage.
+
+      - id: rbc_fullstack_010
+        fact: Sent builder information through a downstream service call to an RBC advisor CRM system.
+
+      - id: rbc_fullstack_011
+        fact: The feature required coordinated changes across frontend state, validation, backend models and logic, workflow orchestration, persistence, and downstream integration.
+
+
+      # ------------------------------------------------------------
+      # RBC - Camunda / backend work
+      # ------------------------------------------------------------
+
+      - id: rbc_camunda_001
+        fact: Implemented a comparatively complex backend feature involving Camunda BPMN workflow changes.
+
+      - id: rbc_camunda_002
+        fact: Modified and rerouted Camunda BPMN process models.
+
+      - id: rbc_camunda_003
+        fact: Added persistence for additional mortgage-application values required by the workflow.
+
+      - id: rbc_camunda_004
+        fact: Propagated additional application values through multiple backend layers.
+
+      - id: rbc_camunda_005
+        fact: Updated mortgage decision-summary information sent to downstream CRM systems.
+
+      - id: rbc_camunda_006
+        fact: The feature required coordinated changes across workflow orchestration, backend business logic, persistence, and downstream CRM integration.
+
+
+      # ------------------------------------------------------------
+      # RBC - Java / Spring modernization detail
+      # ------------------------------------------------------------
+
+      - id: rbc_migration_001
+        fact: Modernized Java services across multiple repositories.
+
+      - id: rbc_migration_002
+        fact: Upgraded services to Java 25.
+
+      - id: rbc_migration_003
+        fact: Upgraded services to Spring Boot 4.
+
+      - id: rbc_migration_004
+        fact: Resolved dependency and compatibility issues caused by framework and runtime upgrades.
+
+      - id: rbc_migration_005
+        fact: Used unit tests to validate upgraded services.
+
+      - id: rbc_migration_006
+        fact: Used Postman to validate API and service behavior following upgrades.
+
+      - id: rbc_migration_007
+        fact: Performed regression testing following service migrations.
+
+      - id: rbc_migration_008
+        fact: Validated service behavior in development environments.
+
+      - id: rbc_migration_009
+        fact: Validated service behavior in UAT environments.
+
+
+      # ------------------------------------------------------------
+      # RBC - professional / enterprise engineering context
+      # ------------------------------------------------------------
+
+      - id: rbc_professional_001
+        fact: Worked on both frontend and backend tickets rather than being restricted to a single application layer.
+
+      - id: rbc_professional_002
+        fact: Worked with Angular, Java Spring Boot, Camunda, persistence layers, and downstream enterprise integrations within the same internship.
+
+      - id: rbc_professional_003
+        fact: Worked within a large enterprise software environment containing multiple repositories and interconnected systems.
+
+      - id: rbc_professional_004
+        fact: Collaborated with developers, business analysts, designers, and QA throughout feature development.
+
+      - id: rbc_professional_005
+        fact: Participated in sprint planning, code review, testing, release, and production software-development processes.
+
+      - id: rbc_professional_006
+        fact: Used AI-assisted and LLM-based tooling as part of software engineering and developer-tooling work.
+
+
   appficiency:
     employer: Appficiency
     title: Software Developer Intern
