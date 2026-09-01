@@ -11,16 +11,16 @@
       "location": "Toronto, ON",
       "bullets": [
         {
-          "text": "Enabled new-construction mortgage pre-approval data to flow from Angular intake through Java Spring Boot and Camunda into downstream advisor CRM systems.",
-          "facts": ["rbc_001", "rbc_002", "rbc_003", "rbc_004", "rbc_005"]
+          "text": "Shipped full-stack features for RBC's mortgage pre-approval platform across Angular, Java Spring Boot, Camunda, persistence, and downstream CRM integrations.",
+          "facts": ["rbc_fullstack_001", "rbc_fullstack_002", "rbc_002", "rbc_003", "rbc_004", "rbc_fullstack_009", "rbc_005"]
         },
         {
-          "text": "Shipped production updates in an enterprise Agile team by collaborating with developers, business analysts, designers, and QA across sprint planning, code reviews, testing, and releases.",
-          "facts": ["rbc_006", "rbc_007", "rbc_008"]
+          "text": "Modernized Java services by upgrading to Java 25 and Spring Boot 4 across multiple repositories, resolving dependency issues and validating changes through unit, regression, and UAT testing.",
+          "facts": ["rbc_migration_001", "rbc_migration_002", "rbc_migration_003", "rbc_migration_004", "rbc_migration_005", "rbc_migration_007", "rbc_migration_009"]
         },
         {
-          "text": "Reduced LLM context retrieval for a CI/CD PR reviewer workflow by up to \\textbf{70\\%} by building cached dependency maps across Java, Angular, Python, and React repositories.",
-          "facts": ["rbc_017", "rbc_018", "rbc_019", "rbc_020", "rbc_021", "rbc_022", "rbc_023", "rbc_024"]
+          "text": "Reduced LLM context retrieval for an internal CI/CD PR reviewer by up to \\textbf{70\\%} by building cached dependency maps across Java, Angular, Python, and React repositories.",
+          "facts": ["rbc_017", "rbc_018", "rbc_019", "rbc_020", "rbc_021", "rbc_022", "rbc_023"]
         },
         {
           "text": "Built an AI interview listener using RBC's internal AI gateway, reducing RBCx interview review effort by \\textbf{50\\%}; ranked \\textbf{1st} in its use-case category and presented to \\textbf{4} RBC vice presidents.",
@@ -41,10 +41,6 @@
         {
           "text": "Extended the AI testing platform across \\textbf{4 company products} by persisting generated tests, prompts, patch history, and prior run results.",
           "facts": ["app_007", "app_008", "app_009", "app_010", "app_011"]
-        },
-        {
-          "text": "Drove consultant adoption by evaluating existing testing tools, delivering \\textbf{2} project/results presentations, and packaging \\textbf{6 feature walkthroughs} with Confluence docs, README, and testing instructions.",
-          "facts": ["app_012", "app_013", "app_014", "app_015", "app_016"]
         }
       ]
     },
@@ -59,11 +55,11 @@
           "facts": ["rws_001", "rws_002", "rws_003", "rws_004", "rws_005"]
         },
         {
-          "text": "Integrated QuickBooks syncs with PostgreSQL to automate sales, expense, accounting, and emailing.",
+          "text": "Automated sales, expense, accounting, and email workflows by integrating QuickBooks with PostgreSQL-backed internal systems.",
           "facts": ["rws_006", "rws_007", "rws_008", "rws_009", "rws_010", "rws_011"]
         },
         {
-          "text": "Modernized \\textbf{4 legacy internal services} across logistics, media sharing, and project tracking by shipping large-scale feature upgrades across MERN and LAMP applications on GCP/AWS.",
+          "text": "Modernized \\textbf{4 legacy internal services} across logistics, media sharing, and project tracking by shipping feature upgrades across MERN and LAMP applications on GCP/AWS.",
           "facts": ["rws_012", "rws_013", "rws_014", "rws_015", "rws_016", "rws_017", "rws_018", "rws_019"]
         }
       ]
@@ -75,12 +71,8 @@
       "location": "Mississauga, ON",
       "bullets": [
         {
-          "text": "Led a \\textbf{6-person team} to deploy a public-facing 3D discovery platform for Ontario library makerspaces, covering roughly \\textbf{50\\%} of Ontario libraries.",
-          "facts": ["research_001", "research_002", "research_003", "research_004"]
-        },
-        {
-          "text": "Built Mapbox GL 3D search, distance filtering, event browsing, and chatbot-assisted project creation workflows to help users discover Ontario library makerspaces.",
-          "facts": ["research_004", "research_005", "research_006", "research_007", "research_008"]
+          "text": "Led a \\textbf{6-person team} to deploy a Mapbox GL 3D discovery platform covering roughly \\textbf{50\\%} of Ontario libraries with spatial search, filtering, event browsing, and chatbot-assisted project creation.",
+          "facts": ["research_001", "research_002", "research_003", "research_004", "research_005", "research_006", "research_007", "research_008"]
         }
       ]
     }
@@ -93,12 +85,20 @@
       "dates": "Jan 2026 -- April 2026",
       "bullets": [
         {
-          "text": "Built an agentic planning tool that converts rough software ideas into requirements, architecture diagrams, task breakdowns, UI wireframes, and exportable plans.",
-          "facts": ["mentor_001", "mentor_002", "mentor_003", "mentor_004", "mentor_005", "mentor_006"]
-        },
+          "text": "Built a Linux Foundation-proposed agentic planning tool that turns software ideas into requirements, architecture, task plans, and UI wireframes using LangGraph agents coordinated through Supabase/PostgreSQL state.",
+          "facts": ["mentor_022", "mentor_001", "mentor_002", "mentor_003", "mentor_004", "mentor_005", "mentor_008", "mentor_010", "mentor_011"]
+        }
+      ]
+    },
+    {
+      "name": "Realify",
+      "url": "https://github.com/Michael660-max/Realify",
+      "tech": "Python, React, FastAPI, PyTorch, Three.js",
+      "dates": "May 2025 -- Aug 2025",
+      "bullets": [
         {
-          "text": "Coordinated LangGraph agents through shared Supabase/PostgreSQL state to preserve consistency across outputs, delivering the \\textbf{Linux Foundation-proposed} project with UofT teammates and mentor support.",
-          "facts": ["mentor_008", "mentor_010", "mentor_011", "mentor_012", "mentor_022"]
+          "text": "Built a solo full-stack AI app that transforms face sketches into photorealistic portraits and interactive 3D models using Stable Diffusion/ControlNet, MediaPipe, and Three.js.",
+          "facts": ["realify_001", "realify_002", "realify_008", "realify_013", "realify_005", "realify_004", "realify_007", "realify_022"]
         }
       ]
     }
@@ -114,7 +114,7 @@
     },
     {
       "label": "Frontend",
-      "items": "React, Angular, Next.js, Jest, jQuery, Mapbox GL"
+      "items": "React, Angular, Next.js, Three.js, Jest, Mapbox GL"
     },
     {
       "label": "AI/ML \\& Tools",

@@ -108,20 +108,37 @@ Rules:
 - **TARGETABLE role:** selectively surface detailed facts only when they materially strengthen alignment with the JD.
 - Do not make a general resume more technically verbose merely because more facts are available.
 
-# How to write a bullet
+# Bullet writing standard
 
-Spirit of Google's XYZ method — *Accomplished X, measured by Y, by doing Z* — but don't mechanically force every bullet into identical syntax. A strong bullet generally communicates:
+Use the spirit of Google's XYZ method — *Accomplished X, measured by Y, by doing Z*. Don't mechanically force every bullet into identical syntax, and don't invent a Y when no metric exists.
 
-- what was built, changed, or improved
-- technical implementation
-- measurable impact or scale, where available
-- why the work mattered
+Every final bullet should maximize useful information per line and generally communicate some combination of:
 
-Prefer strong verbs: Built, Designed, Developed, Implemented, Reduced, Optimized, Migrated, Automated, Integrated, Scaled, Led.
+1. What was built, changed, shipped, automated, or improved.
+2. The technical implementation that demonstrates engineering ability.
+3. Measurable impact or scale, when a verified metric exists.
+4. Why the work mattered or what capability it enabled.
 
-Avoid filler: Worked on, Helped with, Responsible for, Utilized, Leveraged.
+Prefer putting the accomplishment, outcome, or strongest candidate signal before lower-level implementation details.
 
-Preserve metrics exactly — never round, invent, or drop a hedge word (e.g. "approximately", "up to") that's in the source fact. Never weaken a strong bullet just to wedge in a keyword.
+Prefer strong verbs: Built, Designed, Developed, Implemented, Shipped, Reduced, Optimized, Migrated, Modernized, Automated, Integrated, Scaled, Led.
+
+Avoid weak filler: Worked on, Helped with, Responsible for, Utilized, Leveraged.
+
+Do not add implementation detail merely because it exists in the fact bank. For a general SWE resume, prefer enough technical detail to establish credibility while keeping the bullet understandable to a technical recruiter who does not know the project's internal architecture.
+
+Preserve verified metrics exactly. Never:
+
+- round a metric
+- strengthen an approximate metric
+- remove words such as "approximately", "roughly", or "up to"
+- invent scale
+- invent an outcome
+- call something "large-scale", "high-performance", "production-scale", "distributed", or similar unless the facts justify that wording
+
+A bullet without a metric can still be excellent when technical difficulty, ownership, scope, or the resulting product is itself a strong signal.
+
+Never weaken a strong accomplishment merely to insert a JD keyword.
 
 # Skills section policy
 
